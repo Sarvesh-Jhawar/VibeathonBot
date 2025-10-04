@@ -1,0 +1,179 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi", "Hello", "Hey", "Good morning", "Good afternoon",
+        "Greetings", "What's up", "How are you", "Hi there",
+        "Hii", "Helloo", "Heyy", "Yo", "Sup", "Wassup",
+        "How's it going?", "Good evening", "Morning", "Afternoon",
+        "Hi bot", "Hola", "Namaste", "Bonjour",
+        "Hey bot", "Hey cds club", "Yo bro", "Wassup bot", "Hey dude",
+        "Ello", "Helo", "Hyy", "Hai", "Hlo",
+        "Wassup man", "Heya", "Hellooo", "Hiya", "Howdy",
+        "What's good", "What's happening", "Sup club",
+        "hi cds", "general hello", "anyone there", "heyy club", "talk to bot",
+        "hello chatbot", "yo cds", "start chat"
+      ],
+      "responses": [
+        "Hello! I'm the Vibeathon chatbot. How can I assist you today?",
+        "Hi there! Welcome to Vibeothon — what would you like to know?",
+        " Social media, event, Vibeothon, contact, feedback, collaborations, projects , etc"
+      ]
+    },
+    {
+      "tag": "membership",
+      "patterns": [
+        "Who can join CDSC?", "Can I join the club?", "How to become a member?",
+        "What are the requirements to join?", "I want to be part of your organization",
+        "How do I sign up?", "Am I eligible to join?", "What do I need to become a member?",
+        "How can I get involved?", "I want to participate in CDSC", "Membership details",
+        "Sign up process", "Eligibility criteria", "Join cds", "cdsc registration",
+        "Be a member", "Join club", "How do I get in?", "Membership signup",
+        "Enroll", "Joining cds club", "Eligibility to join", "I want membership",
+        "Join process", "How do I enroll", "Sign up cds", "Join form", "Club entry",
+        "Can outsiders join?", "Member info pls", "Can freshmen join?", "Any restrictions?"
+      ],
+      "responses": [
+        "Anyone with a passion for coding and development can join CDSC! Beginners and experienced developers are all welcome.",
+        "CDSC membership is open to all students interested in coding and software — no prior experience needed, just enthusiasm!"
+      ]
+    },
+    {
+      "tag": "registration",
+      "patterns": [
+        "How can I register for events?", "How to sign up for XYZ event?", "What's the registration process?",
+        "Where do I register?", "How do I enroll for events?", "What's the signup procedure?",
+        "How can I participate in events?", "Where is the registration link?", "How do I book a spot?",
+        "Can you help me register?", "Event sign up", "How to apply for event", "Event enrollment",
+        "I want to join the workshop", "Register me", "Register for hackathon",
+        "How to book?", "How to attend?", "Sign me for event", "Event form", "Where to sign up?",
+        "Participation link?", "Registration details", "Event reg", "Sign up link pls"
+      ],
+      "responses": [
+        "To register, check the Events section on our website or follow links on Instagram @cbitdsc and LinkedIn CBIT Developer Student Club. Once you fill the form, you’ll receive a confirmation email.",
+        "Registration is simple just use the links shared on Instagram @cbitdsc and LinkedIn CBIT Developer Student Club to sign up."
+      ]
+    },
+    {
+      "tag": "event_cost",
+      "patterns": [
+        "Are events free or paid?", "Do I need to pay for events?", "What's the cost of events?",
+        "How much do events cost?", "Are there any charges?", "Is there a fee?",
+        "Do events require payment?", "Are workshops free?", "Any registration fees?", "Event charges?",
+        "Fee details", "Is it free?", "Event price", "Cost to join event", "Any money needed?",
+        "Pay or free?", "Event fee?", "Do I pay?", "Price of hackathon", "Event ticket price"
+      ],
+      "responses": [
+        "Most CDSC workshops and sessions are free, while some special events may have minimal fees. Please check the specific event page for details."
+      ]
+    },
+    { 
+      "tag": "collaborations",
+      "patterns": [
+        "Are there collaborations with other clubs?", "Do you work with other clubs?", "Any partnerships?",
+        "Joint events with other organizations?", "Do you collaborate?", "Cross-club activities?",
+        "Inter-club partnerships?", "Joint workshops?", "Collaborative projects?", "Club partnerships"
+      ],
+      "responses": [
+        "Yes, CDSC collaborates with other clubs for workshops, hackathons, and tech events. Find updates on Instagram @cbitdsc and LinkedIn CBIT Developer Student Club.",
+        "We partner with technical groups and organizations for events and projects. Keep an eye on Instagram @cbitdsc and LinkedIn CBIT Developer Student Club for updates."
+      ]
+    }, 
+    {
+      "tag": "social_media",
+      "patterns": [
+        "What are the social media handles?", "Where can I follow CDSC?", "Instagram handle", "LinkedIn page",
+        "Social media links", "How to follow you?", "Your social accounts?", "Where do you post updates?",
+        "Social media presence", "Follow on Instagram", "Insta id?", "LinkedIn profile?", "Any social links?"
+      ],
+      "responses": [
+        "Follow us on Instagram @cbitdsc and LinkedIn CBIT Developer Student Club for all the latest updates, events, and workshops."
+      ]
+    },
+    {
+      "tag": "github",
+      "patterns": [
+        "Does CDSC have GitHub?", "What's your GitHub repository?", "GitHub link", "Where are your projects?",
+        "Can I see your code?", "Open source projects", "Repository link", "GitHub organization",
+        "Project repositories", "Code contributions"
+      ],
+      "responses": [
+        "Yes! Our GitHub organization hosts open-source projects, member contributions, and collaborative work. Check it out to explore and contribute."
+      ]
+    }, 
+    {
+      "tag": "contact",
+      "patterns": [
+        "How can I contact you?", "Contact information", "How to reach out?", "Who should I contact?",
+        "Get in touch", "Contact details", "Reach the team", "Mail id?", "Phone number?",
+        "How do I message you?", "Email address", "Club email", "Connect with CDSC"
+      ],
+      "responses": [
+        "You can reach us anytime via Instagram @cbitdsc, LinkedIn CBIT Developer Student Club, or by email at cbitdsc@gmail.com."
+      ]
+    },
+    {
+      "tag": "events",
+      "patterns": [
+        "What events do you organize?", "Upcoming events", "What's happening?", "Event schedule",
+        "Workshop details", "What activities?", "Event calendar", "Latest events", "Future programs?",
+        "Next event?", "Event updates", "Any competitions?", "Hackathons soon?", "Coding events?",
+        "Upcoming workshops?", "Event agenda"
+      ],
+      "responses": [
+        "We organize coding workshops, hackathons, tech talks, project showcases, and collaborations. For updates, follow Instagram @cbitdsc and LinkedIn CBIT Developer Student Club."
+      ]
+    },
+    {
+      "tag": "projects",
+      "patterns": [
+        "What projects is the club working on?", "Current projects", "Club initiatives", "What are you building?",
+        "Active projects", "Development work", "Club projects", "What's being developed?", "Project updates",
+        "Software projects", "What are you coding?", "Ongoing work?", "CDSC projects?"
+      ],
+      "responses": [
+        "We're working on web apps, mobile apps, and AI/ML projects. You can view and contribute to them on our GitHub."
+      ]
+    },
+    {
+      "tag": "feedback",
+      "patterns": [
+        "I have a suggestion", "Can I give feedback?", "I have an idea", "Feedback form",
+        "Suggestions", "How to provide input?", "I want to suggest something", "Feedback channel"
+      ],
+      "responses": [
+        "We'd love your feedback! Share ideas with us via Instagram @cbitdsc, LinkedIn CBIT Developer Student Club, or email us at cbitdsc@gmail.com."
+      ]
+    },
+    {
+      "tag": "vibeathonx",
+      "patterns": [
+        "Tell me about VibeathonX", "What is VibeathonX?", "VibeathonX details",
+        "When is VibeathonX?", "Where is VibeathonX?", "VibeathonX event info",
+        "Hackathon VibeathonX", "VibeathonX schedule", "VibeathonX date and venue",
+        "VibeathonX activities"
+      ],
+      "responses": [
+        "VibeathonX will be held on October 17-18 at Assembly Hall, CBIT, featuring a 24-hour hackathon and expert-led tech talks.",
+        "On October 17-18, Assembly Hall CBIT will host VibeathonX with a mix of industry talks and an exciting 24-hour hackathon.",
+        "Mark your calendars: VibeathonX at Assembly Hall, CBIT, October 17-18 — a full program of hackathon challenges and technology discussions."
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [
+        "?", "random", "idk", "no idea", "misc", "help me", "tell me something",
+        "general info", "info pls", "confused", "not sure", "say anything",
+        "details", "anything", "hmm", "weird text", "nonsense", "random words",""
+      ],
+      "responses": [
+        "I didn't catch that. Try asking about our events, membership, or socials!",
+        "Hmm, not sure I understood. Maybe ask me about CDSC's projects, collaborations, or VibeathonX?",
+        "That seems unclear. You could try asking about registration, events, or how to connect with us on Instagram @cbitdsc and LinkedIn CBIT Developer Student Club."
+      ]
+    }
+  ] 
+}
+
+
